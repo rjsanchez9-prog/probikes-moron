@@ -1,1 +1,0 @@
-ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIsHYdCukjT6SvO5Z2nkE/sUrjvxGUcpwUsiGhT0KEuN mac-mini-jolarbikes-20261220
